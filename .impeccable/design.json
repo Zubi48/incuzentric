@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T23:40:00Z",
+  "title": "Design System: Incuzentric",
+  "extensions": {
+    "colorMeta": {
+      "crystal-violet": { "role": "primary", "displayName": "Crystal Violet" },
+      "agar": { "role": "secondary", "displayName": "Agar" },
+      "safranin": { "role": "tertiary", "displayName": "Safranin" },
+      "incubator-teal": { "role": "tertiary", "displayName": "Incubator Teal" },
+      "bench": { "role": "neutral", "displayName": "Bench" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero and closing headline only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles and product names." },
+      "field-label": { "displayName": "Field label", "purpose": "Uppercase field names on label sheets." },
+      "body": { "displayName": "Body", "purpose": "All reading text." },
+      "lid-label": { "displayName": "Lid label", "purpose": "Hand-lettered plate lids only." }
+    },
+    "shadows": [
+      { "name": "plate", "value": "inset 0 0 0 10px rgb(255 255 255 / .55), inset 0 -18px 40px rgb(120 70 0 / .22), 0 30px 50px -28px rgb(36 17 63 / .5)", "purpose": "Glass rim, agar depth, bench shadow." },
+      { "name": "lift", "value": "0 24px 40px -24px rgb(0 0 0 / .6)", "purpose": "Label sheets and screenshots." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "All transitions." },
+      { "name": "colony-growth", "value": "r = max * (1 - e^(-2.2t))", "purpose": "Canvas colony growth; once per plate on first view." }
+    ],
+    "breakpoints": [{ "name": "md", "value": "980px" }, { "name": "sm", "value": "720px" }]
+  },
+  "components": [
+    { "name": "Primary Button", "kind": "button", "refersTo": "button-primary", "description": "Main action, violet.", "html": "<a class=\"ds-btn\" href=\"#\">Start a project</a>", "css": ".ds-btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;font:700 1rem/1 Anybody,sans-serif;font-stretch:112%;color:#fff;background:#3a1d6b;border:2px solid #3a1d6b;border-radius:6px;text-decoration:none;transition:transform .25s cubic-bezier(.16,1,.3,1),background-color .2s}.ds-btn:hover{background:#24113f;transform:translateY(-2px)}.ds-btn:active{transform:none}.ds-btn:focus-visible{outline:3px solid #4e9f96;outline-offset:3px}" },
+    { "name": "Agar Button", "kind": "button", "refersTo": "button-agar", "description": "Action on violet grounds.", "html": "<a class=\"ds-btn-agar\" href=\"#\">Tell us about it</a>", "css": ".ds-btn-agar{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;font:700 1rem/1 Anybody,sans-serif;color:#24113f;background:#e9b04a;border-radius:6px;text-decoration:none}.ds-btn-agar:hover{background:#f6d48c}.ds-btn-agar:focus-visible{outline:3px solid #4e9f96;outline-offset:3px}" },
+    { "name": "Label Sheet", "kind": "card", "refersTo": "label-sheet", "description": "Product specimen label with ruled fields.", "html": "<div class=\"ds-sheet\"><h3>Amorea</h3><p class=\"ds-live\"><span></span>Live at amorea.net</p><dl><div><dt>Type</dt><dd>Web app</dd></div></dl></div>", "css": ".ds-sheet{background:#fff;color:#1d1530;border-radius:6px;padding:30px;box-shadow:0 24px 40px -24px rgb(0 0 0 / .6)}.ds-sheet h3{margin:0;font:800 2.2rem/1 Anybody,sans-serif;font-stretch:120%;color:#3a1d6b;border-bottom:2px solid #3a1d6b;padding-bottom:12px}.ds-live{display:flex;gap:8px;align-items:center;font-weight:600;color:#4a4060}.ds-live span{width:9px;height:9px;border-radius:50%;background:#c8335d}.ds-sheet dl div{display:grid;grid-template-columns:7.5em 1fr;padding:9px 0;border-bottom:1px solid rgb(58 29 107 / .14)}.ds-sheet dt{font:700 .74rem/1.6 Anybody,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#2b6a62}.ds-sheet dd{margin:0}" },
+    { "name": "Agar Plate", "kind": "custom", "description": "Petri plate with lid label.", "html": "<div class=\"ds-plate\"><span>plate 03 · yours?</span></div>", "css": ".ds-plate{position:relative;width:200px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f6d48c,#e9b04a 72%,#b97c12);box-shadow:inset 0 0 0 7px rgb(255 255 255 / .45),0 20px 30px -18px rgb(0 0 0 / .7)}.ds-plate span{position:absolute;left:50%;bottom:12%;transform:translateX(-50%) rotate(-3deg);font:700 1.15rem/1 Caveat,cursive;color:#24113f;background:#fbf6e6;padding:6px 14px;white-space:nowrap}" }
+  ],
+  "narrative": {
+    "northStar": "The Incubator Bench",
+    "overview": "Incuzentric is a technology hub incubator, so the site is a microbiology bench: a cool white lab surface ruled with a 5 mm graticule, petri plates of amber agar, crystal-violet stain for ink, and paper specimen labels with ruled fields. Each product is a culture that visibly grew; an empty plate invites the next one. The world refuses the dark agency page with a gradient hero and a grid of service cards.",
+    "keyCharacteristics": ["Every element sits on one 20 px graticule; major lines every 100 px.", "Whole regions commit to one colour: bench white, drenched crystal violet, drenched agar amber.", "Plates are circles of agar with a glass rim and a hand-lettered lid label; colonies grow on them in canvas.", "Facts live on label sheets as ruled field/value rows."],
+    "rules": [
+      { "name": "The Stain Rule", "body": "Violet is a stain, not a gradient: it is flat ink on text and a flat drenched field with a white graticule, never a purple-to-anything gradient.", "section": "colors" },
+      { "name": "The Live Rule", "body": "Safranin appears only beside something that is running in production right now.", "section": "colors" }
+    ],
+    "dos": ["Do give every new product a plate, a label sheet with real fields, and a link to the live product.", "Do keep the graticule visible on bench and violet grounds.", "Do label demonstration material and keep claims to what is real."],
+    "donts": ["Don't add eyebrow kickers, gradient text, or icon-card grids.", "Don't put white text on the light teal or gray text on violet.", "Don't use Caveat for anything but lid labels."]
+  }
+}
