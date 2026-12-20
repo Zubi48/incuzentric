@@ -7,23 +7,23 @@ related_targets: []
 
 # Surface brief: incuzentric.com landing
 
-Scope: index.html, full redesign (replacement world). Mode: Persuade.
-Audience: prospective clients and partners checking who Incuzentric LLC is and what it has shipped.
-Job: understand "a studio that releases its own products and builds yours", open Amorea and HardBlog, reach the contact section.
-Proof: two live products (amorea.net, hardblog.net) with screenshots from the live sites; founder Carlos Zubiate, 9+ years.
-Constraints: static GitHub Pages; no PHP form; no invented stats, clients, testimonials, dates or pricing. English. Contact email undecided: marked placeholder.
-Decision round: presented in chat via the question tool (decision page unreachable from this remote session); owner chose the pick card (record label catalog).
+Scope: index.html, full redesign (replacement world, replaces the record-label version). Mode: Persuade.
+Audience: business owners and partners checking whether Incuzentric LLC is a credible company to hire.
+Job: understand what the company does, see its services and its own products, reach the contact section.
+Proof: two products the company runs (amorea.net, hardblog.net); founder Carlos Zubiate, 9+ years in technology services.
+Constraints: static GitHub Pages; no invented clients, numbers, dates or claims; contact email still a placeholder; English.
+Decision: owner asked for a serious company site with no theme and not a portfolio (2026-12-20), and picked "small software firms" (thoughtbot.com, 37signals.com) as the craft bar. Category standard, executed straight.
 
 ## Direction contract
 
-THESIS: Incuzentric runs like an independent record label: it puts out its own releases under catalog numbers (INC-001 Amorea, INC-002 HardBlog) and produces for other people. Refuses the dark agency page with a gradient hero and a grid of service cards.
+THESIS: Incuzentric presents itself as a company: what it does, for whom, how, and that it builds and runs its own software. Refuses every themed metaphor and the portfolio layout of big screenshots and case-study cards.
 
-OWN-WORLD: Drenched house-sleeve teal (#4E9F96, the logo's colour) owns the opening; the catalog runs on cool grey insert stock with near-black ink. Each release is a square flat-colour sleeve in its product's own colours (Amorea rose-red on ivory, HardBlog yellow on charcoal) with a vinyl disc and printed centre label; the open slot is a plain white die-cut sleeve. One typeface, Archivo, ranked by its width axis: expanded black for titles, condensed caps for spines and catalog numbers, normal width for reading. Hairline rules and tabular catalog numbers like a label's back-catalog insert.
+OWN-WORLD: White ground and near-white section bands, near-black ink, cool greys for secondary text and hairlines; the logo's teal (#4E9F96) appears only in the logo, and a deeper teal (#1E5D56) carries links, the primary button and focus. One sober American workhorse face, Public Sans, in a tight scale with weight doing the hierarchy. Hairline-ruled lists and two-column text blocks, no cards, no icons tiles, no shadows except the sticky header on scroll.
 
-STORY: Visitor sees the label's sleeves on the teal house ground and reads one sentence on what the studio does; scrolls the catalog: each release opens as a spread with sleeve, disc, liner notes (tracklist = features, credits = stack, status stamp) and the live-site screenshot with a link; reaches INC-003, a blank sleeve offering the next catalog number; reads production services as a credits list, the founder note, and the contact.
+STORY: Visitor reads one plain sentence on what Incuzentric does and for whom, sees the company facts beside it, scans services as a ruled list, sees Amorea and HardBlog listed as the company's products with status and links, reads how the company works and who leads it, and finds the contact section.
 
-FIRST VIEWPORT: Masthead bar with logo and four links. Left 7/12: hook in expanded black Archivo ("We release our own software. We can produce yours."), one plain paragraph, primary button "Start a project" to #contact, secondary "Browse the catalog". Right 5/12: the three sleeves stacked and fanned on the teal ground, discs half out, catalog numbers on the spines.
+FIRST VIEWPORT: Header with logo, four links and a "Contact us" button. Left 7/12: H1 in Public Sans semibold around 3.5rem, a two-sentence lede, primary "Contact us" button and "Our services" text link. Right 4/12: a "Company facts" definition list (legal name, based in, focus, products, founder) separated by hairlines.
 
-FORM: Impeccable's pick (grounded direction 1 of 7, record label catalog), seed:fc097bd3f8fdcdd1. Raises: from emission-line rail (declined) status is carried by stamp form (solid LIVE, outlined PRE-LAUNCH), never by hue; from drum machine step row (declined) the empty slot is an invitation: INC-003 blank sleeve; from jacquard brocade (declined) every credit is traceable: each release links to the live product. Signature interaction: discs slide out of their sleeves as each release enters view and turn slowly on hover; reduced motion shows them resting half out.
+FORM: seed: none (pinned) "hazla mas seria no le des tematica haz algo mas serio no lo hagas ver tanto como portafolio". Category standard: small software company site.
 
 FINISH: "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"

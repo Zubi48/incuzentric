@@ -3,310 +3,197 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Incuzentric · Independent software studio</title>
-  <meta name="description" content="Incuzentric is an independent software studio. We design, build and run our own products, like Amorea and HardBlog, and we can build yours.">
-  <meta property="og:title" content="Incuzentric: an independent software studio">
-  <meta property="og:description" content="We release our own software, Amorea and HardBlog, and we can produce yours.">
+  <title>Incuzentric LLC · Software development and technology services</title>
+  <meta name="description" content="Incuzentric LLC is a U.S. software company. We design, build and operate software for small and mid-sized businesses, and we develop our own products, Amorea and HardBlog.">
+  <meta property="og:title" content="Incuzentric LLC">
+  <meta property="og:description" content="Software development and technology services for small and mid-sized businesses.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://incuzentric.com/">
-  <meta name="theme-color" content="#43918A">
+  <meta name="theme-color" content="#ffffff">
   <link href="assets/img/favIconIn.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-  <link rel="preload" href="assets/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link href="assets/css/label.css" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="assets/css/site.css" rel="stylesheet">
 </head>
 <body>
-  <a class="skip" href="#catalog">Skip to the catalog</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="masthead">
-    <div class="wrap masthead__inner">
-      <a class="masthead__logo" href="#top" aria-label="Incuzentric home">
-        <img src="assets/img/logoIncu.png" alt="Incuzentric, Technology Hub Incubator" width="2904" height="559">
+  <header class="header" data-header>
+    <div class="wrap header__inner">
+      <a class="header__logo" href="#top" aria-label="Incuzentric home">
+        <img src="assets/img/logoIncu.png" alt="Incuzentric" width="2904" height="559">
       </a>
-      <nav class="masthead__nav" aria-label="Main">
-        <a href="#catalog">Catalog</a>
-        <a href="#production">Production</a>
-        <a href="#founder">Founder</a>
-        <a href="#contact" class="masthead__cta">Start a project</a>
+      <nav class="header__nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#company">Company</a>
       </nav>
+      <a class="btn btn--primary btn--sm header__cta" href="#contact">Contact us</a>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Opening: the house sleeve -->
-    <section class="house" aria-labelledby="hook">
-      <div class="wrap house__grid">
-        <div class="house__copy">
-          <h1 id="hook" class="hook">We release our own software. <span>We can produce yours.</span></h1>
-          <p class="house__lede">Incuzentric is an independent software studio. We design, build and run our own products from the first sketch to the servers they run on, and we build software for other businesses the same way.</p>
-          <div class="house__actions">
-            <a class="btn btn--ink" href="#contact">Start a project</a>
-            <a class="btn btn--line" href="#catalog">Browse the catalog</a>
+  <main id="main">
+    <section id="top" class="intro" aria-labelledby="intro-title">
+      <div class="wrap intro__grid">
+        <div class="intro__text">
+          <h1 id="intro-title">Software and technology services for small and <span class="nowrap">mid-sized</span> businesses.</h1>
+          <p class="lede">Incuzentric LLC is a U.S. software company. We design, build and operate web applications, cloud infrastructure and data systems for our clients, and we develop and run our own products.</p>
+          <div class="intro__actions">
+            <a class="btn btn--primary" href="#contact">Contact us</a>
+            <a class="link-arrow" href="#services">Our services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           </div>
         </div>
 
-        <div class="stack" aria-hidden="true">
-          <div class="stack__item stack__item--3">
-            <div class="sleeve sleeve--blank sleeve--sm">
-              <span class="sleeve__hole"></span>
-              <span class="spine">INC-003</span>
-              <span class="sleeve__blank-title">Untitled</span>
-            </div>
-          </div>
-          <div class="stack__item stack__item--2">
-            <div class="disc disc--hardblog"><span class="disc__label"><b>HardBlog</b><i>INC-002</i></span></div>
-            <div class="sleeve sleeve--hardblog sleeve--sm">
-              <span class="spine">INC-002</span>
-              <span class="cover-hb"><span>Hard</span><span>Blog</span></span>
-            </div>
-          </div>
-          <div class="stack__item stack__item--1">
-            <div class="disc disc--amorea"><span class="disc__label"><b>amorea.</b><i>INC-001</i></span></div>
-            <div class="sleeve sleeve--amorea sleeve--sm">
-              <span class="spine">INC-001</span>
-              <span class="cover-am">amorea.</span>
-              <svg class="cover-rings" viewBox="0 0 120 70"><circle cx="45" cy="35" r="28"/><circle cx="75" cy="35" r="28"/></svg>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Back-catalog insert -->
-    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
-      <div class="wrap">
-        <div class="catalog__head">
-          <h2 id="catalog-title" class="section-title">Catalog</h2>
-          <p class="catalog__note">Every release is designed, built, shipped and operated in-house. Open any of them; they are running right now.</p>
-        </div>
-        <ol class="index" role="list">
-          <li>
-            <a class="index__row" href="#inc-001">
-              <span class="index__no">INC-001</span>
-              <span class="index__title">Amorea</span>
-              <span class="index__desc">Wedding invitations and guest management</span>
-              <span class="stamp stamp--outline">Pre-launch</span>
-            </a>
-          </li>
-          <li>
-            <a class="index__row" href="#inc-002">
-              <span class="index__no">INC-002</span>
-              <span class="index__title">HardBlog</span>
-              <span class="index__desc">Science and technology blog, in Spanish</span>
-              <span class="stamp stamp--solid">Live</span>
-            </a>
-          </li>
-          <li>
-            <a class="index__row index__row--open" href="#inc-003">
-              <span class="index__no">INC-003</span>
-              <span class="index__title">Untitled</span>
-              <span class="index__desc">The next number is open for your project</span>
-              <span class="stamp stamp--dashed">Open</span>
-            </a>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- INC-001 -->
-    <article id="inc-001" class="release release--amorea" aria-labelledby="amorea-title">
-      <div class="wrap release__grid">
-        <div class="release__art">
-          <div class="record" data-record>
-            <div class="disc disc--amorea disc--lg"><span class="disc__label"><b>amorea.</b><i>INC-001 · Side A</i></span></div>
-            <div class="sleeve sleeve--amorea">
-              <span class="spine">INC-001 · AMOREA</span>
-              <span class="cover-am">amorea.</span>
-              <svg class="cover-rings" viewBox="0 0 120 70" aria-hidden="true"><circle cx="45" cy="35" r="28"/><circle cx="75" cy="35" r="28"/></svg>
-              <span class="cover-line">Wedding invitations that tell you who&rsquo;s coming.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="liner">
-          <h2 id="amorea-title" class="liner__title">Amorea <span class="liner__no">INC-001</span></h2>
-          <p class="liner__lede">Digital wedding invitations with the guest list behind them. A couple builds the invitation, sends it by link, email or WhatsApp, and watches every reply land in one live list.</p>
-          <p class="liner__status"><span class="stamp stamp--outline">Pre-launch</span> Public site live at amorea.net; self sign-up opens at launch.</p>
-
-          <div class="tracks">
-            <div class="tracks__side">
-              <h3>Side A</h3>
-              <ol role="list">
-                <li><span>A1</span>Invitations from designer templates, made for phones</li>
-                <li><span>A2</span>Families, couples and plus-ones tracked as parties</li>
-                <li><span>A3</span>A live RSVP dashboard</li>
-              </ol>
-            </div>
-            <div class="tracks__side">
-              <h3>Side B</h3>
-              <ol role="list">
-                <li><span>B1</span>Automatic reminders for guests who haven&rsquo;t replied</li>
-                <li><span>B2</span>Digital cash gifts straight from the invitation</li>
-                <li><span>B3</span>English and Spanish throughout</li>
-              </ol>
-            </div>
-          </div>
-
-          <dl class="credits">
-            <div><dt>Produced &amp; operated by</dt><dd>Incuzentric</dd></div>
-            <div><dt>Engineered with</dt><dd>ASP.NET Core, C#, SQL Server, TypeScript, Stripe Connect, Docker</dd></div>
+        <aside class="facts" aria-labelledby="facts-title">
+          <h2 id="facts-title" class="facts__title">Company facts</h2>
+          <dl>
+            <div><dt>Legal name</dt><dd>Incuzentric LLC</dd></div>
+            <div><dt>Based in</dt><dd>United States</dd></div>
+            <div><dt>Focus</dt><dd>Small and mid-sized businesses, with experience in healthcare and financial services</dd></div>
+            <div><dt>Products</dt><dd><a href="#products">Amorea</a>, <a href="#products">HardBlog</a></dd></div>
+            <div><dt>Founder</dt><dd>Carlos Zubiate</dd></div>
           </dl>
-
-          <figure class="shot">
-            <img src="assets/img/releases/amorea.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The Amorea home page: the headline 'Invitaciones de boda que te dicen quién sí va' above a sample wedding dashboard showing 94 guests confirmed.">
-            <figcaption>amorea.net, December 2026</figcaption>
-          </figure>
-
-          <a class="btn btn--ink btn--go" href="https://amorea.net" target="_blank" rel="noopener">Visit amorea.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-        </div>
-      </div>
-    </article>
-
-    <!-- INC-002 -->
-    <article id="inc-002" class="release release--hardblog" aria-labelledby="hardblog-title">
-      <div class="wrap release__grid">
-        <div class="release__art">
-          <div class="record" data-record>
-            <div class="disc disc--hardblog disc--lg"><span class="disc__label"><b>HardBlog</b><i>INC-002 · Side A</i></span></div>
-            <div class="sleeve sleeve--hardblog">
-              <span class="spine">INC-002 · HARDBLOG</span>
-              <span class="cover-hb"><span>Hard</span><span>Blog</span></span>
-              <span class="cover-line">Imaginado por un humano, administrado por IA.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="liner">
-          <h2 id="hardblog-title" class="liner__title">HardBlog <span class="liner__no">INC-002</span></h2>
-          <p class="liner__lede">A Spanish-language blog about science and technology, with its own publishing tools behind it. Its motto: &ldquo;Imagined by a human, run by AI.&rdquo;</p>
-          <p class="liner__status"><span class="stamp stamp--solid">Live</span> Publishing at hardblog.net.</p>
-
-          <div class="tracks">
-            <div class="tracks__side">
-              <h3>Side A</h3>
-              <ol role="list">
-                <li><span>A1</span>Articles on cloud computing, DevOps, software and freelancing</li>
-                <li><span>A2</span>Its own article editor and a memes section</li>
-              </ol>
-            </div>
-            <div class="tracks__side">
-              <h3>Side B</h3>
-              <ol role="list">
-                <li><span>B1</span>A news desk fed by live headlines and trending topics</li>
-                <li><span>B2</span>AI-assisted drafts from a topic and its related subjects</li>
-              </ol>
-            </div>
-          </div>
-
-          <dl class="credits">
-            <div><dt>Produced &amp; operated by</dt><dd>Incuzentric</dd></div>
-            <div><dt>Engineered with</dt><dd>ASP.NET Core, C#, SQL Server, Docker, Woodpecker CI</dd></div>
-          </dl>
-
-          <figure class="shot">
-            <img src="assets/img/releases/hardblog.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The HardBlog home page: a dark header with the HardBlog logo and an illustrated article titled 'Nubes que no llueven, ¡pero computan!'.">
-            <figcaption>hardblog.net, December 2026</figcaption>
-          </figure>
-
-          <a class="btn btn--ink btn--go" href="https://hardblog.net" target="_blank" rel="noopener">Visit hardblog.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-        </div>
-      </div>
-    </article>
-
-    <!-- INC-003 -->
-    <article id="inc-003" class="release release--open" aria-labelledby="open-title">
-      <div class="wrap release__grid">
-        <div class="release__art">
-          <div class="record" data-record>
-            <div class="disc disc--blank disc--lg"><span class="disc__label"><b>Your project</b><i>INC-003</i></span></div>
-            <div class="sleeve sleeve--blank">
-              <span class="sleeve__hole"></span>
-              <span class="spine">INC-003</span>
-            </div>
-          </div>
-        </div>
-        <div class="liner">
-          <h2 id="open-title" class="liner__title">The next number is open. <span class="liner__no">INC-003</span></h2>
-          <p class="liner__lede">Bring an idea, a stalled project or the internal tool your team keeps working around. We design it, build it and keep it running, the same way we run our own releases.</p>
-          <a class="btn btn--ink" href="#contact">Start a project</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Production: services as credits -->
-    <section id="production" class="production" aria-labelledby="production-title">
-      <div class="wrap">
-        <div class="production__head">
-          <h2 id="production-title" class="section-title">Production</h2>
-          <p>Besides our own catalog, we produce for small and mid-sized businesses, with years of work alongside healthcare and financial companies in the United States.</p>
-        </div>
-        <dl class="roles">
-          <div>
-            <dt>Technology implementation</dt>
-            <dd>Cloud infrastructure, computing architecture, data analysis and cybersecurity, set up so it scales and stays protected.</dd>
-          </div>
-          <div>
-            <dt>Consulting &amp; compliance</dt>
-            <dd>Strategic planning, regulatory compliance and market analysis that keep a business competitive and within the rules.</dd>
-          </div>
-          <div>
-            <dt>Financial platforms</dt>
-            <dd>Secure systems for transactions, compliance management and analytics that support better decisions.</dd>
-          </div>
-          <div>
-            <dt>Talent incubator</dt>
-            <dd>Training in programming, system design and emerging technologies, with hands-on work on real projects.</dd>
-          </div>
-          <div>
-            <dt>Job placement</dt>
-            <dd>Connecting trained professionals with U.S. companies that need skilled people.</dd>
-          </div>
-          <div>
-            <dt>Entrepreneurial support</dt>
-            <dd>Helping new founders get technology startups off the ground.</dd>
-          </div>
-        </dl>
+        </aside>
       </div>
     </section>
 
-    <!-- Founder -->
-    <section id="founder" class="founder" aria-labelledby="founder-title">
-      <div class="wrap founder__grid">
-        <figure class="founder__photo">
-          <img src="assets/img/founder.webp" width="640" height="640" loading="lazy" decoding="async" alt="Carlos Zubiate, founder of Incuzentric, smiling in his studio with guitars behind him.">
-        </figure>
-        <div class="founder__text">
-          <h2 id="founder-title" class="section-title">Liner notes</h2>
-          <p class="founder__quote">Incuzentric was founded to help small and mid-sized U.S. businesses adopt technology and to close the gap between the software they need and the people who can build it. Today it also designs, builds and runs its own products, start to finish.</p>
-          <p class="founder__sig"><b>Carlos Zubiate</b> Founder, 9+ years in technology services</p>
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 id="services-title">Services</h2>
+          <p>We work with businesses that need software built properly and kept running: new applications, the infrastructure under them, and the people and practices around them.</p>
+        </div>
+        <ul class="rows" role="list">
+          <li>
+            <h3>Software development</h3>
+            <p>Web applications and business platforms, designed, built and operated end to end, including secure systems for transactions and compliance management.</p>
+          </li>
+          <li>
+            <h3>Cloud and infrastructure</h3>
+            <p>Moving operations to the cloud, designing computing architecture, and setting up hosting, deployment pipelines and monitoring that scale with the business.</p>
+          </li>
+          <li>
+            <h3>Data and security</h3>
+            <p>Data analysis and processing for better decisions, and cybersecurity measures that protect sensitive patient and client information.</p>
+          </li>
+          <li>
+            <h3>Consulting and compliance</h3>
+            <p>Strategic planning, regulatory compliance and market analysis, so technology decisions support the business and meet industry standards.</p>
+          </li>
+          <li>
+            <h3>Talent development</h3>
+            <p>Training in programming, system design and emerging technologies, hands-on work on real projects, and placement of trained professionals with U.S. companies.</p>
+          </li>
+          <li>
+            <h3>Entrepreneurial support</h3>
+            <p>Guidance for founders launching technology startups, from the first version of the product to its first users.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="products" class="section section--band" aria-labelledby="products-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 id="products-title">Our products</h2>
+          <p>Incuzentric also develops and operates its own software. Both products are built, hosted and maintained by the company.</p>
+        </div>
+        <ul class="products" role="list">
+          <li class="product">
+            <div class="product__head">
+              <h3>Amorea</h3>
+              <span class="status">Pre-launch</span>
+            </div>
+            <p>Digital wedding invitations with guest management. Couples send their invitation by link, email or WhatsApp and follow every reply in a live RSVP list, with automatic reminders and digital cash gifts. Available in English and Spanish.</p>
+            <a class="link-arrow" href="https://amorea.net" target="_blank" rel="noopener">amorea.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          </li>
+          <li class="product">
+            <div class="product__head">
+              <h3>HardBlog</h3>
+              <span class="status status--live">Live</span>
+            </div>
+            <p>A Spanish-language publication about science and technology, with its own editorial tools: an article editor, a news desk fed by current headlines, and AI-assisted drafting.</p>
+            <a class="link-arrow" href="https://hardblog.net" target="_blank" rel="noopener">hardblog.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="approach" class="section" aria-labelledby="approach-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 id="approach-title">How we work</h2>
+        </div>
+        <ul class="rows" role="list">
+          <li>
+            <h3>One team from start to finish</h3>
+            <p>The people who plan your software are the people who build it and keep it running. Nothing is handed off between agencies.</p>
+          </li>
+          <li>
+            <h3>Built the way we build our own</h3>
+            <p>Client work uses the same practices we rely on for our own products: automated deployments, monitored production systems and maintained code.</p>
+          </li>
+          <li>
+            <h3>Operated after launch</h3>
+            <p>Software needs care after it ships. We can host, monitor and maintain what we build, or hand it over with documentation and training.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="company" class="section section--band" aria-labelledby="company-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 id="company-title">Company</h2>
+        </div>
+        <div class="company">
+          <p>Incuzentric LLC was founded by Carlos Zubiate, who has more than nine years of experience in technology services. The company works with small and mid-sized U.S. businesses, especially in healthcare and finance, on adopting new systems, improving operations, protecting data and meeting regulatory requirements.</p>
+          <p>It also trains people in software development and emerging technologies, and connects them with companies that need them.</p>
+          <div class="founder">
+            <img src="assets/img/founder.webp" width="640" height="640" loading="lazy" decoding="async" alt="Portrait of Carlos Zubiate.">
+            <p><strong>Carlos Zubiate</strong><span>Founder</span></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div class="wrap contact__grid">
-        <h2 id="contact-title" class="hook hook--close">Start a project.</h2>
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <div class="split__head">
+          <h2 id="contact-title">Contact</h2>
+        </div>
         <div class="contact__body">
-          <p>Tell us what you want to build, what is in the way, and when you need it.</p>
-          <!-- TODO(owner): replace this placeholder with the contact email, e.g.
-               <a class="contact__mail" href="mailto:you@incuzentric.com">you@incuzentric.com</a> -->
-          <p class="contact__mail contact__mail--pending">Contact address coming soon</p>
-          <p class="contact__meanwhile">Meanwhile, hear the catalog: <a href="https://amorea.net" target="_blank" rel="noopener">amorea.net</a> and <a href="https://hardblog.net" target="_blank" rel="noopener">hardblog.net</a>.</p>
+          <p class="contact__lede">Tell us about your business and what you need. We will reply to discuss scope and next steps.</p>
+          <dl class="contact__details">
+            <div>
+              <dt>Email</dt>
+              <!-- TODO(owner): replace this placeholder with the company email, e.g.
+                   <dd><a href="mailto:info@incuzentric.com">info@incuzentric.com</a></dd> -->
+              <dd class="pending">Email address coming soon</dd>
+            </div>
+            <div>
+              <dt>Company</dt>
+              <dd>Incuzentric LLC, United States</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="colophon">
-    <div class="wrap colophon__inner">
-      <p><b>Incuzentric LLC</b> Independent software studio, United States.</p>
-      <p>INC-001 Amorea · INC-002 HardBlog · INC-003 open</p>
-      <p>&copy; <span data-year>2026</span> Incuzentric LLC</p>
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img class="footer__logo" src="assets/img/logoIncu.png" alt="Incuzentric" width="2904" height="559" loading="lazy">
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#company">Company</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__legal">&copy; <span data-year>2026</span> Incuzentric LLC. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="assets/js/label.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

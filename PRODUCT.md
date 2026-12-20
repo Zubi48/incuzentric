@@ -18,7 +18,7 @@ Incuzentric is a software studio: it designs, builds and operates its own produc
 
 ## Positioning
 
-Confirmed by the owner (2026-12-19): lead as a studio that builds products. The products are the proof; client services are a secondary section, not the headline.
+Confirmed by the owner: Incuzentric is a software company that builds for businesses and develops its own products (2026-12-19). Presented as a company, not a portfolio (2026-12-20).
 
 ## Operating Context
 
@@ -35,6 +35,7 @@ Static site on GitHub Pages (repo Zubi48/incuzentric, CNAME incuzentric.com). Th
 
 ## Brand Commitments
 
+- **Standing preference (owner, 2026-12-20):** the site is the LLC's company website: serious and professional, with no visual theme or metaphor, and it must not read as a portfolio. Amorea and HardBlog appear as the company's products, not as a showcase. Tone and finish bar: small software firms such as thoughtbot.com and 37signals.com (craft level only, not their look).
 - Name INCUZENTRIC; logo `assets/img/logoIncu.png` (hexagon mark, teal #4E9F96 on near-black), tagline "Technology Hub Incubator". Favicon `assets/img/favIconIn.png`.
 
 ## Evidence on Hand
