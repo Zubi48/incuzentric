@@ -24,12 +24,12 @@
 
   // services explorer
   var services = [
-    ['Software development', 'Web applications and business platforms, designed, built and operated end to end, including secure systems for transactions and compliance management.'],
-    ['Cloud and infrastructure', 'Moving operations to the cloud, designing computing architecture, and setting up hosting, deployment pipelines and monitoring that scale with the business.'],
-    ['Data and security', 'Data analysis and processing for better decisions, and cybersecurity measures that protect sensitive patient and client information.'],
-    ['Consulting and compliance', 'Strategic planning, regulatory compliance and market analysis, so technology decisions support the business and meet industry standards.'],
-    ['Talent development', 'Training in programming, system design and emerging technologies, hands-on work on real projects, and placement of trained professionals with U.S. companies.'],
-    ['Entrepreneurial support', 'Guidance for founders launching technology startups, from the first version of the product to its first users.']
+    ['Product engineering', 'Web applications, internal tools and customer-facing platforms, designed, built and shipped by the same team, with secure payments and access control where the product needs them.'],
+    ['Cloud and DevOps', 'Cloud architecture, hosting, deployment pipelines and monitoring, set up so releases are routine and the system grows with demand.'],
+    ['Data systems', 'Databases, data pipelines and reporting that turn the information a business already collects into decisions it can trust.'],
+    ['Security', 'Access control, encryption, backups and security reviews built into the work from the start, to protect the data your customers trust you with.'],
+    ['Technology consulting', 'Architecture reviews, technical planning and guidance on regulatory requirements, so technology decisions fit the business before money is spent.'],
+    ['Startups', 'For founders launching a technology product: scoping, building and launching the first version, then improving it with real users.']
   ];
   var tl = document.querySelector('[data-svc-tabs]'), panel = document.querySelector('[data-svc-panel]');
   var arrow = '<svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';

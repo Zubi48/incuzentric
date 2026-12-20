@@ -14,7 +14,7 @@ Secondary: visitors coming from Incuzentric's own products (Amorea, HardBlog) wh
 
 ## Product Purpose
 
-Incuzentric is a software studio: it designs, builds and operates its own products, and offers the same capability to small and mid-sized U.S. businesses. The landing page succeeds when a visitor understands that the studio ships and runs real products end to end, can open those products, and knows how to start a conversation.
+Incuzentric is a software studio: it designs, builds and operates its own products, and offers the same capability to businesses across industries. The landing page succeeds when a visitor understands that the studio ships and runs real products end to end, can open those products, and knows how to start a conversation.
 
 ## Positioning
 
@@ -28,7 +28,7 @@ Static site on GitHub Pages (repo Zubi48/incuzentric, CNAME incuzentric.com). Th
 
 - **Amorea** (https://amorea.net): digital wedding invitations with guest management. Couples build an invitation, send it by link, email or WhatsApp, and see who is coming in one live list: parties and plus-ones, RSVP dashboard, automatic reminders, digital cash gifts inside the invitation (Stripe Connect). Bilingual EN/ES. Free to start; one-time price per wedding. Pre-launch: self sign-up is still off in production. Built with ASP.NET Core / C#, SQL Server, TypeScript, Stripe.
 - **HardBlog** (https://hardblog.net): Spanish-language science and technology blog (cloud computing, DevOps & CI/CD, software, freelancing), with its own editor, a memes section, a GNews-fed news desk and AI-assisted drafting. Motto: "Imaginado por un humano, administrado por IA." Built with ASP.NET Core / C#, SQL Server.
-- **Services** (from the previous site, kept as a secondary section): technology implementation (cloud, architecture, data, cybersecurity), consulting and compliance, talent incubator and training, job placement, entrepreneurial support. Historic focus: healthcare and financial SMEs.
+- **Services** (from the previous site, kept as a secondary section): technology implementation (cloud, architecture, data, cybersecurity), consulting and compliance, talent incubator and training, job placement, entrepreneurial support. Positioning (owner, 2026-12-20): no industry focus on the site; the earlier healthcare and finance emphasis was removed because it narrowed the company.
 - Static HTML/CSS/JS only; GitHub Pages does not run PHP, so the old `forms/contact.php` cannot send mail.
 - **Contact:** undecided (owner, 2026-12-19). No email is published; the contact section carries a marked placeholder for the owner to fill in.
 - **Language:** English (owner, 2026-12-19).
