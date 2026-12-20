@@ -104,7 +104,7 @@ a:hover { color: var(--accent-hover); }
 
 /* Intro */
 .intro { padding-block: var(--s9) var(--s9); border-bottom: 1px solid var(--rule); }
-.intro__grid { display: grid; grid-template-columns: 7fr 4fr; gap: var(--s9); align-items: start; }
+.intro__grid { display: block; }
 .intro h1 {
   font-size: clamp(2.25rem, 1.4rem + 2.6vw, 3.5rem);
   line-height: 1.1; font-weight: 650; letter-spacing: -0.022em;
@@ -113,11 +113,6 @@ a:hover { color: var(--accent-hover); }
 .lede { margin-top: var(--s5); max-width: 56ch; font-size: 1.1875rem; line-height: 1.6; color: var(--text); }
 .intro__actions { margin-top: var(--s6); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s5); }
 
-.facts { padding-top: var(--s2); }
-.facts__title { font-size: 0.875rem; font-weight: 600; color: var(--muted); padding-bottom: var(--s3); border-bottom: 1px solid var(--rule-strong); }
-.facts dl div { display: grid; grid-template-columns: 7.5rem 1fr; gap: var(--s4); padding-block: var(--s3); border-bottom: 1px solid var(--rule); font-size: 0.9375rem; line-height: 1.5; }
-.facts dt { color: var(--muted); }
-.facts dd { color: var(--ink); }
 
 /* Sections */
 .section { padding-block: var(--s9); }
@@ -171,13 +166,12 @@ a:hover { color: var(--accent-hover); }
 
 /* Responsive */
 @media (max-width: 960px) {
-  .intro__grid, .split { grid-template-columns: 1fr; gap: var(--s7); }
+  .split { grid-template-columns: 1fr; gap: var(--s7); }
   .split { gap: var(--s6); }
   .split__head { position: static; }
   .rows li { grid-template-columns: 1fr; gap: var(--s2); }
   .intro { padding-block: var(--s8); }
   .section { padding-block: var(--s8); }
-  .facts { max-width: 560px; }
 }
 @media (max-width: 640px) {
   .header__inner { flex-wrap: wrap; row-gap: 0; padding-top: var(--s3); }
@@ -187,6 +181,6 @@ a:hover { color: var(--accent-hover); }
   html { scroll-padding-top: 128px; }
   .header__logo img { height: 26px; }
   .lede { font-size: 1.0625rem; }
-  .facts dl div, .contact__details div { grid-template-columns: 6.5rem 1fr; gap: var(--s3); }
+  .contact__details div { grid-template-columns: 6.5rem 1fr; gap: var(--s3); }
   .section { padding-block: var(--s7) var(--s8); }
 }

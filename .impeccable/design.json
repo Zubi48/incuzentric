@@ -197,11 +197,11 @@
       },
       "small": {
         "displayName": "Small",
-        "purpose": "Nav, facts list, footer nav, small button."
+        "purpose": "Nav, footer nav, small button."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "The muted 'Company facts' heading; sentence case."
+        "purpose": "Small muted captions; sentence case."
       },
       "status": {
         "displayName": "Status",
@@ -297,14 +297,6 @@
       "css": ":host{--white:#ffffff;--band:#f5f7f6;--ink:#141917;--text:#2a312f;--muted:#5a6461;--rule:#dfe4e2;--rule-strong:#c4ccc9;--accent:#1e5d56;--accent-hover:#164943;--accent-tint:#e6f0ee;}.ds-status{font-family:\"Public Sans\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif;font-size:.8125rem;font-weight:600;line-height:1;padding:.45em .7em;border-radius:999px;color:var(--muted);border:1px solid var(--rule-strong);background:var(--white);white-space:nowrap;}.ds-status--live{color:var(--accent);border-color:#a9cbc6;background:var(--accent-tint);}"
     },
     {
-      "name": "Company Facts",
-      "kind": "custom",
-      "refersTo": "facts-row",
-      "description": "Definition list ruled with hairlines; muted terms, ink values.",
-      "html": "<aside class=\"ds-facts\"><h2 class=\"ds-facts__title\">Company facts</h2><dl><div><dt>Legal name</dt><dd>Incuzentric LLC</dd></div><div><dt>Based in</dt><dd>United States</dd></div></dl></aside>",
-      "css": ":host{--white:#ffffff;--band:#f5f7f6;--ink:#141917;--text:#2a312f;--muted:#5a6461;--rule:#dfe4e2;--rule-strong:#c4ccc9;--accent:#1e5d56;--accent-hover:#164943;--accent-tint:#e6f0ee;}.ds-facts{font-family:\"Public Sans\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif;max-width:420px;}.ds-facts h2,.ds-facts dl,.ds-facts dd{margin:0;}.ds-facts__title{font-size:.875rem;font-weight:600;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--rule-strong);}.ds-facts dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:16px;padding-block:12px;border-bottom:1px solid var(--rule);font-size:.9375rem;line-height:1.5;}.ds-facts dt{color:var(--muted);}.ds-facts dd{color:var(--ink);}"
-    },
-    {
       "name": "Ruled Rows",
       "kind": "custom",
       "refersTo": "ruled-row",
@@ -357,7 +349,7 @@
     "dos": [
       "Do set every surface in Public Sans and build hierarchy with weights 400, 600 and 650.",
       "Do keep Working Teal (#1e5d56) for links, the primary button, focus and the Live status only.",
-      "Do present lists (services, products, approach, facts, contact) as hairline-ruled rows: Rule Strong (#c4ccc9) on top, Rule (#dfe4e2) between.",
+      "Do present lists (services, products, approach, contact) as hairline-ruled rows: Rule Strong (#c4ccc9) on top, Rule (#dfe4e2) between.",
       "Do use the 4fr / 7fr split with a sticky heading column for every content section.",
       "Do alternate Paper White (#ffffff) and Band (#f5f7f6) sections.",
       "Do list the company's products with an honest status and a link to the live site.",

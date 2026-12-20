@@ -20,9 +20,9 @@ THESIS: Incuzentric presents itself as a company: what it does, for whom, how, a
 
 OWN-WORLD: White ground and near-white section bands, near-black ink, cool greys for secondary text and hairlines; the logo's teal (#4E9F96) appears only in the logo, and a deeper teal (#1E5D56) carries links, the primary button and focus. One sober American workhorse face, Public Sans, in a tight scale with weight doing the hierarchy. Hairline-ruled lists and two-column text blocks, no cards, no icons tiles, no shadows except the sticky header on scroll.
 
-STORY: Visitor reads one plain sentence on what Incuzentric does and for whom, sees the company facts beside it, scans services as a ruled list, sees Amorea and HardBlog listed as the company's products with status and links, reads how the company works, and finds the contact section.
+STORY: Visitor reads one plain sentence on what Incuzentric does and for whom, scans services as a ruled list, sees Amorea and HardBlog listed as the company's products with status and links, reads how the company works, and finds the contact section.
 
-FIRST VIEWPORT: Header with logo, four links and a "Contact us" button. Left 7/12: H1 in Public Sans semibold around 3.5rem, a two-sentence lede, primary "Contact us" button and "Our services" text link. Right 4/12: a "Company facts" definition list (legal name, based in, focus, products) separated by hairlines.
+FIRST VIEWPORT: Header with logo, four links and a "Contact us" button. Single left column: H1 in Public Sans semibold around 3.5rem, a two-sentence lede, primary "Contact us" button and "Our services" text link.
 
 FORM: seed: none (pinned) "hazla mas seria no le des tematica haz algo mas serio no lo hagas ver tanto como portafolio". Category standard: small software company site.
 

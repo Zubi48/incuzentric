@@ -110,10 +110,10 @@ components:
     typography: "{typography.status}"
     rounded: "{rounded.pill}"
     padding: "0.45em 0.7em"
-  facts-row:
+  details-row:
     textColor: "{colors.ink}"
     typography: "{typography.small}"
-    padding: "12px 0"
+    padding: "16px 0"
   ruled-row:
     textColor: "{colors.text}"
     padding: "24px 0"
@@ -176,8 +176,8 @@ A near-monochrome palette of ink and cool grey on white, with a single deep teal
 - **Row title** (600, 1.0625rem, 1.45): H3s in ruled rows (services, how we work).
 - **Lede** (400, 1.1875rem, 1.6, max 56ch; 1.0625rem under 640px): the intro lede and the contact lede.
 - **Body** (400, 1.0625rem, 1.65): all running text, held to 60 to 64ch.
-- **Small** (0.9375rem, 1.5): nav, facts list, footer nav, small button.
-- **Label** (600, 0.875rem, muted): the "Company facts" heading; sentence case, never uppercase, never tracked.
+- **Small** (0.9375rem, 1.5): nav, footer nav, small button.
+- **Label** (600, 0.875rem, muted): small captions; sentence case, never uppercase, never tracked.
 - **Status** (600, 0.8125rem, line-height 1): product status pills.
 
 ### Named Rules
@@ -187,7 +187,7 @@ A near-monochrome palette of ink and cool grey on white, with a single deep teal
 
 - **Container:** `min(100% - 48px, 1180px)`, centred.
 - **Header:** sticky, 72px tall; anchor targets get `scroll-padding-top` of header height plus 16px.
-- **Intro:** 7fr / 4fr grid with a 96px gap: H1, lede and actions left; "Company facts" definition list right.
+- **Intro:** a single left-aligned column: H1 (max 18ch), lede and actions, with open space to the right.
 - **Sections:** 96px vertical padding (64px under 960px; 48px top / 64px bottom under 640px). White and band backgrounds alternate: Services white, Products band, How we work white, Company band, Contact white, footer band.
 - **Split:** every section below the intro is a 4fr / 7fr grid with a 96px gap; the heading column is sticky at header height plus 32px. Under 960px it collapses to one column and the heading stops sticking.
 - **Ruled rows:** 15rem title column beside the description, 32px gap; stacked under 960px.
@@ -222,8 +222,8 @@ A text link in Working Teal, 600 weight, no underline at rest, underlined on hov
 ### Navigation
 Logo (32px tall) left; three text links (0.9375rem, 500, Text colour, Teal on hover, 32px apart) pushed right, then the small primary button 24px after them. Under 640px the header wraps: logo and button on the first row, the links on a full-width second row 24px apart; no link is hidden. Footer repeats the nav on the band with a 24px logo and a ruled legal line.
 
-### Company facts (definition list)
-A 0.875rem muted label over a Rule Strong hairline, then rows of term (muted, 7.5rem column) and value (Ink) at 0.9375rem, each closed by a Rule hairline. The contact details reuse the same anatomy at 16px row padding.
+### Contact details (definition list)
+A Rule Strong hairline, then rows of term (muted, 7.5rem column) and value (Ink), each closed by a Rule hairline, at 16px row padding.
 
 ### Ruled rows
 The services and approach lists: a Rule Strong top line, then rows with 24px vertical padding and a Rule bottom line, title (row title) left, description (body, max 60ch) right.
@@ -239,7 +239,7 @@ Each product is a register entry, not a card: Rule Strong top line, name (title)
 ### Do:
 - **Do** set every surface in Public Sans and build hierarchy with weights 400, 600 and 650.
 - **Do** keep Working Teal (#1e5d56) for links, the primary button, focus and the Live status only.
-- **Do** present lists (services, products, approach, facts, contact) as hairline-ruled rows: Rule Strong (#c4ccc9) on top, Rule (#dfe4e2) between.
+- **Do** present lists (services, products, approach, contact) as hairline-ruled rows: Rule Strong (#c4ccc9) on top, Rule (#dfe4e2) between.
 - **Do** use the 4fr / 7fr split with a sticky heading column for every content section.
 - **Do** alternate Paper White (#ffffff) and Band (#f5f7f6) sections.
 - **Do** list the company's products with an honest status and a link to the live site.
