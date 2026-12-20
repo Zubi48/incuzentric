@@ -234,6 +234,12 @@ Each product is a register entry, not a card: Rule Strong top line, name (title)
 ### Status pill
 0.8125rem, 600, pill radius, 1px border. Default (Pre-launch): Muted text on white with a Rule Strong border. Live: Working Teal text on Teal Wash with a #a9cbc6 border.
 
+### Interactive layer (2026-12-20)
+
+The landing now follows mockup 3 ("Interactive"), which Carlos chose: a rotating phrase in the hero, a services explorer (vertical tabs and a panel), a pinned horizontal "How we work" track on wide screens, and product tabs with a sliding underline. All motion is gated by `.js` and `prefers-reduced-motion`; below 900px the track becomes a plain list.
+
+**Product logos.** Each product panel opens with a logo plate: 20:7, at most 320px wide (full width on phones), 8px radius, 1px rule border. Logos are the products' own files, never redrawn or recolored: `assets/img/products/amorea.svg` (coral wordmark, on a white plate) and `assets/img/products/hardblog.webp` (white and yellow wordmark, on an ink plate, as on hardblog.net). Heights are optically balanced: Amorea 46px, HardBlog 36px.
+
 ## Do's and Don'ts
 
 ### Do:
