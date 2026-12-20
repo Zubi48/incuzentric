@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incuzentric LLC · Mockup 1: Chapters</title>
+<meta name="description" content="Incuzentric LLC is a U.S. software company. We design, build and operate software for small and mid-sized businesses, and we develop our own products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400..700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root {
+  --white: #ffffff; --band: #f5f7f6; --ink: #141917; --text: #2a312f; --muted: #5a6461;
+  --rule: #dfe4e2; --rule-strong: #c4ccc9; --accent: #1e5d56; --accent-hover: #164943;
+  --accent-tint: #e6f0ee; --accent-border: #a9cbc6; --on-accent: #ffffff; --on-accent-soft: #cfe3df;
+  --font: "Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap: 1180px; --header-h: 72px;
+  --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-snap-type: y proximity; scroll-padding-top: var(--header-h); }
+body { margin: 0; font-family: var(--font); font-size: 1.0625rem; line-height: 1.65; color: var(--text); background: var(--white); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { color: var(--ink); text-wrap: balance; }
+a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+::selection { background: var(--accent-tint); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.wrap { width: min(100% - 48px, var(--wrap)); margin-inline: auto; }
+.skip { position: absolute; left: 16px; top: -100px; z-index: 60; padding: 8px 16px; background: var(--ink); color: #fff; }
+.skip:focus { top: 16px; }
+
+/* progress */
+.progress { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 40; background: transparent; }
+.progress span { display: block; height: 100%; background: var(--accent); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
+
+/* header */
+.header { position: fixed; inset: 0 0 auto 0; z-index: 30; background: rgb(255 255 255 / 0.94); backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid transparent; transition: border-color .3s var(--ease); }
+.header.is-scrolled { border-bottom-color: var(--rule); }
+.header__inner { display: flex; align-items: center; gap: var(--s6); min-height: var(--header-h); }
+.header__logo img { height: 30px; width: auto; display: block; }
+.header__nav { margin-left: auto; display: flex; gap: var(--s6); font-size: .9375rem; font-weight: 500; }
+.header__nav a { color: var(--text); text-decoration: none; position: relative; padding-block: 6px; }
+.header__nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; transition: transform .35s var(--ease); }
+.header__nav a:hover::after, .header__nav a[aria-current="true"]::after { transform: scaleX(1); }
+.header__nav a[aria-current="true"] { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 6px; font: inherit; font-weight: 600; font-size: 1rem; text-decoration: none; background: var(--accent); color: #fff; transition: background-color .2s var(--ease); }
+.btn:hover { background: var(--accent-hover); color: #fff; }
+.btn--sm { min-height: 40px; padding: 0 16px; font-size: .9375rem; }
+.btn svg, .link svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s var(--ease); }
+.btn:hover svg, .link:hover svg { transform: translateX(3px); }
+.link { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
+.link:hover { text-decoration: underline; }
+
+/* chapter index */
+.index { position: fixed; right: 28px; top: 50%; transform: translateY(-50%); z-index: 20; display: grid; gap: 14px; }
+.index a { display: flex; align-items: center; justify-content: flex-end; gap: 12px; color: var(--muted); text-decoration: none; font-size: .8125rem; font-weight: 500; }
+.index a span { opacity: 0; transform: translateX(6px); transition: opacity .3s var(--ease), transform .3s var(--ease); }
+.index a i { width: 18px; height: 1px; background: var(--rule-strong); transition: width .4s var(--ease), background-color .3s; }
+.index a:hover span, .index a[aria-current="true"] span { opacity: 1; transform: none; }
+.index a[aria-current="true"] { color: var(--ink); }
+.index a[aria-current="true"] i { width: 36px; background: var(--accent); }
+.on-dark .index a, body.on-dark .index a { color: var(--on-accent-soft); }
+
+/* chapters */
+.chapter { position: relative; min-height: 100svh; display: flex; align-items: center; padding-block: calc(var(--header-h) + var(--s8)) var(--s9); scroll-snap-align: start; overflow: hidden; }
+.chapter--band { background: var(--band); }
+.chapter--accent { background: var(--accent); color: var(--on-accent-soft); }
+.chapter--accent h2 { color: #fff; }
+.chapter .wrap { position: relative; }
+.chapter__rule { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--rule); }
+.chapter__rule::after { content: ""; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; transition: transform 1.2s var(--ease); }
+.chapter.is-in .chapter__rule::after { transform: scaleX(1); }
+.chapter--accent .chapter__rule { display: none; }
+.head { display: grid; grid-template-columns: 4fr 7fr; gap: var(--s9); align-items: start; }
+.head h2 { font-size: clamp(2rem, 1.3rem + 2vw, 3rem); line-height: 1.08; font-weight: 650; letter-spacing: -0.02em; }
+.head p { color: var(--muted); max-width: 46ch; font-size: 1.125rem; }
+
+/* hero */
+.hero h1 { font-size: clamp(2.5rem, 1.2rem + 4.4vw, 5rem); line-height: 1.04; font-weight: 650; letter-spacing: -0.03em; max-width: 16ch; }
+.hero .line { display: block; overflow: hidden; padding-bottom: 0.06em; }
+.hero .line > span { display: inline-block; }
+.hero .lede { margin-top: var(--s6); max-width: 54ch; font-size: 1.25rem; line-height: 1.6; }
+.hero .actions { margin-top: var(--s7); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s6); }
+.grid-lines { position: absolute; inset: -20% 0; pointer-events: none; background-image: linear-gradient(to right, var(--rule) 1px, transparent 1px); background-size: calc(100% / 12) 100%; opacity: .55; mask-image: linear-gradient(to left, #000 0%, transparent 70%); transform: translateY(var(--drift, 0px)); }
+.scroll-cue { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); display: grid; justify-items: center; gap: 8px; color: var(--muted); font-size: .8125rem; text-decoration: none; }
+.scroll-cue i { width: 1px; height: 40px; background: var(--rule-strong); position: relative; overflow: hidden; }
+.scroll-cue i::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--accent); animation: cue 2.2s var(--ease) infinite; }
+@keyframes cue { to { top: 100%; } }
+
+/* services */
+.services { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s8); border-top: 1px solid var(--rule-strong); }
+.services li { padding-block: var(--s5); border-bottom: 1px solid var(--rule); }
+.services h3 { font-size: 1.0625rem; font-weight: 600; }
+.services p { margin-top: 6px; font-size: 1rem; }
+
+/* products */
+.products { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s7); }
+.product { position: relative; padding: var(--s6) 0 0; border-top: 1px solid var(--rule-strong); }
+.product::before { content: ""; position: absolute; left: 0; top: -1px; height: 1px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; transition: transform .6s var(--ease); }
+.product:hover::before, .product:focus-within::before { transform: scaleX(1); }
+.product__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.product h3 { font-size: clamp(1.6rem, 1.2rem + 1vw, 2.1rem); font-weight: 650; letter-spacing: -0.015em; }
+.product p { margin-top: var(--s3); }
+.product .link { margin-top: var(--s5); }
+.status { font-size: .8125rem; font-weight: 600; line-height: 1; padding: .45em .7em; border-radius: 999px; color: var(--muted); border: 1px solid var(--rule-strong); background: #fff; white-space: nowrap; }
+.status--live { color: var(--accent); border-color: var(--accent-border); background: var(--accent-tint); }
+
+/* approach */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s7); }
+.steps li { border-top: 1px solid var(--rule-strong); padding-top: var(--s5); }
+.steps h3 { font-size: 1.25rem; font-weight: 650; line-height: 1.3; }
+.steps p { margin-top: var(--s3); }
+
+/* company */
+.statement { font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem); line-height: 1.35; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; max-width: 34ch; }
+.company-more { margin-top: var(--s6); max-width: 60ch; color: var(--text); }
+
+/* contact */
+.contact h2 { font-size: clamp(2.5rem, 1.4rem + 3.6vw, 4.5rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 650; }
+.contact .lede { margin-top: var(--s5); font-size: 1.25rem; color: #fff; max-width: 44ch; }
+.contact dl { margin-top: var(--s7); border-top: 1px solid rgb(255 255 255 / .35); max-width: 640px; }
+.contact dl div { display: grid; grid-template-columns: 8rem 1fr; gap: 16px; padding-block: 16px; border-bottom: 1px solid rgb(255 255 255 / .2); }
+.contact dd { color: #fff; }
+.contact .pending { font-style: italic; color: var(--on-accent-soft); }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: var(--s9); padding-top: var(--s5); border-top: 1px solid rgb(255 255 255 / .2); font-size: .875rem; }
+.footer a { color: #fff; text-decoration: none; margin-left: 20px; }
+.footer a:hover { text-decoration: underline; }
+
+/* reveal motion: content visible unless JS + motion allowed */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] { opacity: 0; transform: translateY(28px); clip-path: inset(0 0 100% 0); transition: opacity .9s var(--ease), transform 1s var(--ease), clip-path 1.1s var(--ease); transition-delay: calc(var(--i, 0) * 90ms); }
+  .js .is-in [data-reveal] { opacity: 1; transform: none; clip-path: inset(0 0 -10% 0); }
+  .js .hero .line > span { transform: translateY(105%); transition: transform 1.1s var(--ease); transition-delay: calc(var(--i, 0) * 110ms + 100ms); }
+  .js .hero.is-in .line > span { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; scroll-snap-type: none; }
+  .scroll-cue i::after { animation: none; }
+}
+
+@media (max-width: 1100px) { .index { display: none; } }
+@media (max-width: 900px) {
+  html { scroll-snap-type: none; }
+  .chapter { min-height: auto; padding-block: var(--s9); }
+  .chapter.hero { min-height: 88svh; padding-top: calc(var(--header-h) + var(--s8)); }
+  .head, .services, .products, .steps { grid-template-columns: 1fr; gap: var(--s6); }
+  .services { column-gap: 0; }
+  .scroll-cue { display: none; }
+}
+@media (max-width: 640px) {
+  .header__nav { display: none; }
+  .header__inner { justify-content: space-between; }
+  .contact dl div { grid-template-columns: 6rem 1fr; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="header" data-header>
+  <div class="wrap header__inner">
+    <a class="header__logo" href="#top" aria-label="Incuzentric home"><img src="data:image/webp;base64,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" alt="Incuzentric" width="560" height="108"></a>
+    <nav class="header__nav" aria-label="Main">
+      <a href="#services" data-nav>Services</a>
+      <a href="#products" data-nav>Products</a>
+      <a href="#company" data-nav>Company</a>
+    </nav>
+    <a class="btn btn--sm" href="#contact">Contact us</a>
+  </div>
+</header>
+
+<nav class="index" aria-label="Sections">
+  <a href="#top" data-nav><span>Introduction</span><i></i></a>
+  <a href="#services" data-nav><span>Services</span><i></i></a>
+  <a href="#products" data-nav><span>Products</span><i></i></a>
+  <a href="#approach" data-nav><span>How we work</span><i></i></a>
+  <a href="#company" data-nav><span>Company</span><i></i></a>
+  <a href="#contact" data-nav><span>Contact</span><i></i></a>
+</nav>
+
+<main id="main">
+  <section id="top" class="chapter hero" data-chapter aria-labelledby="hero-title">
+    <div class="grid-lines" data-drift aria-hidden="true"></div>
+    <div class="wrap">
+      <h1 id="hero-title">
+        <span class="line"><span style="--i:0">Software and</span></span>
+        <span class="line"><span style="--i:1">technology services</span></span>
+        <span class="line"><span style="--i:2">for small and</span></span>
+        <span class="line"><span style="--i:3">mid-sized businesses.</span></span>
+      </h1>
+      <p class="lede" data-reveal style="--i:5">Incuzentric LLC is a U.S. software company. We design, build and operate web applications, cloud infrastructure and data systems for our clients, and we develop and run our own products.</p>
+      <div class="actions" data-reveal style="--i:6">
+        <a class="btn" href="#contact">Contact us</a>
+        <a class="link" href="#services">Our services <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#services" aria-label="Scroll to services"><i></i></a>
+  </section>
+
+  <section id="services" class="chapter" data-chapter aria-labelledby="services-title">
+    <div class="chapter__rule" aria-hidden="true"></div>
+    <div class="wrap head">
+      <div>
+        <h2 id="services-title" data-reveal>Services</h2>
+        <p data-reveal style="--i:1">We work with businesses that need software built properly and kept running: new applications, the infrastructure under them, and the people and practices around them.</p>
+      </div>
+      <ul class="services" role="list">
+        <li data-reveal style="--i:1"><h3>Software development</h3><p>Web applications and business platforms, designed, built and operated end to end, including secure systems for transactions and compliance management.</p></li>
+        <li data-reveal style="--i:2"><h3>Cloud and infrastructure</h3><p>Moving operations to the cloud, designing computing architecture, and setting up hosting, deployment pipelines and monitoring.</p></li>
+        <li data-reveal style="--i:3"><h3>Data and security</h3><p>Data analysis and processing for better decisions, and cybersecurity that protects sensitive patient and client information.</p></li>
+        <li data-reveal style="--i:4"><h3>Consulting and compliance</h3><p>Strategic planning, regulatory compliance and market analysis, so technology decisions support the business.</p></li>
+        <li data-reveal style="--i:5"><h3>Talent development</h3><p>Training in programming, system design and emerging technologies, and placement of trained professionals with U.S. companies.</p></li>
+        <li data-reveal style="--i:6"><h3>Entrepreneurial support</h3><p>Guidance for founders launching technology startups, from the first version of the product to its first users.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="products" class="chapter chapter--band" data-chapter aria-labelledby="products-title">
+    <div class="chapter__rule" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head" style="margin-bottom: var(--s8)">
+        <h2 id="products-title" data-reveal>Our products</h2>
+        <p data-reveal style="--i:1">Incuzentric also develops and operates its own software. Both products are built, hosted and maintained by the company.</p>
+      </div>
+      <ul class="products" role="list">
+        <li class="product" data-reveal style="--i:2">
+          <div class="product__head"><h3>Amorea</h3><span class="status">Pre-launch</span></div>
+          <p>Digital wedding invitations with guest management. Couples send their invitation by link, email or WhatsApp and follow every reply in a live RSVP list, with automatic reminders and digital cash gifts. Available in English and Spanish.</p>
+          <a class="link" href="https://amorea.net" target="_blank" rel="noopener">amorea.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+        </li>
+        <li class="product" data-reveal style="--i:3">
+          <div class="product__head"><h3>HardBlog</h3><span class="status status--live">Live</span></div>
+          <p>A Spanish-language publication about science and technology, with its own editorial tools: an article editor, a news desk fed by current headlines, and AI-assisted drafting.</p>
+          <a class="link" href="https://hardblog.net" target="_blank" rel="noopener">hardblog.net <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="approach" class="chapter" data-chapter aria-labelledby="approach-title">
+    <div class="chapter__rule" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head" style="margin-bottom: var(--s8)">
+        <h2 id="approach-title" data-reveal>How we work</h2>
+        <p data-reveal style="--i:1">The same practices we rely on for our own products, applied to yours.</p>
+      </div>
+      <ul class="steps" role="list">
+        <li data-reveal style="--i:2"><h3>One team from start to finish</h3><p>The people who plan your software are the people who build it and keep it running. Nothing is handed off between agencies.</p></li>
+        <li data-reveal style="--i:3"><h3>Built the way we build our own</h3><p>Automated deployments, monitored production systems and maintained code, on client work as on our products.</p></li>
+        <li data-reveal style="--i:4"><h3>Operated after launch</h3><p>We can host, monitor and maintain what we build, or hand it over with documentation and training.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="company" class="chapter chapter--band" data-chapter aria-labelledby="company-title">
+    <div class="chapter__rule" aria-hidden="true"></div>
+    <div class="wrap head">
+      <h2 id="company-title" data-reveal>Company</h2>
+      <div>
+        <p class="statement" data-reveal style="--i:1">Incuzentric LLC works with small and mid-sized U.S. businesses, especially in healthcare and finance, on adopting new systems, improving operations, protecting data and meeting regulatory requirements.</p>
+        <p class="company-more" data-reveal style="--i:2">It also trains people in software development and emerging technologies, and connects them with companies that need them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="chapter chapter--accent contact" data-chapter data-dark aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title" data-reveal>Let&rsquo;s talk about your project.</h2>
+      <p class="lede" data-reveal style="--i:1">Tell us about your business and what you need. We will reply to discuss scope and next steps.</p>
+      <dl data-reveal style="--i:2">
+        <div><dt>Email</dt><dd class="pending">Email address coming soon</dd></div>
+        <div><dt>Company</dt><dd>Incuzentric LLC, United States</dd></div>
+      </dl>
+      <footer class="footer" data-reveal style="--i:3">
+        <span>&copy; <span data-year>2026</span> Incuzentric LLC. All rights reserved.</span>
+        <span><a href="#services">Services</a><a href="#products">Products</a><a href="#company">Company</a></span>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var chapters = [].slice.call(document.querySelectorAll('[data-chapter]'));
+  var navLinks = [].slice.call(document.querySelectorAll('[data-nav]'));
+  var header = document.querySelector('[data-header]');
+  var bar = document.querySelector('.progress span');
+  var drift = document.querySelector('[data-drift]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('is-in'); });
+    }, { threshold: 0.18 });
+    chapters.forEach(function (c) { io.observe(c); });
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var id = '#' + e.target.id;
+        navLinks.forEach(function (a) { a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false'); });
+        document.body.classList.toggle('on-dark', e.target.hasAttribute('data-dark'));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    chapters.forEach(function (c) { spy.observe(c); });
+  } else { chapters.forEach(function (c) { c.classList.add('is-in'); }); }
+  var ticking = false;
+  function onScroll() {
+    var y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
+    header.classList.toggle('is-scrolled', y > 8);
+    if (!reduce && drift) drift.style.setProperty('--drift', (y * 0.25).toFixed(1) + 'px');
+    ticking = false;
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+  var yr = document.querySelector('[data-year]'); if (yr) yr.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
