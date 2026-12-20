@@ -64,7 +64,6 @@ rounded:
   focus: "2px"
   control: "6px"
   pill: "999px"
-  avatar: "50%"
 spacing:
   s1: "4px"
   s2: "8px"
@@ -118,9 +117,6 @@ components:
   ruled-row:
     textColor: "{colors.text}"
     padding: "24px 0"
-  founder-portrait:
-    rounded: "{rounded.avatar}"
-    size: "88px"
 ---
 
 # Design System: Incuzentric LLC
@@ -155,11 +151,11 @@ A near-monochrome palette of ink and cool grey on white, with a single deep teal
 ### Neutral
 - **Paper White** (#ffffff): page ground and the header (at 96% opacity).
 - **Band** (#f5f7f6): alternating section bands (Products, Company) and the footer.
-- **Ink** (#141917): headings, definition-list values, the founder's name, contact lede.
+- **Ink** (#141917): headings, definition-list values, contact lede.
 - **Text** (#2a312f): body copy, nav links, row descriptions.
 - **Muted** (#5a6461): section intros, definition-list terms, status pill text, legal line, pending placeholders.
 - **Rule** (#dfe4e2): hairlines between rows and under the scrolled header.
-- **Rule Strong** (#c4ccc9): the top rule that opens each ruled list, product entry and founder block; the status pill border.
+- **Rule Strong** (#c4ccc9): the top rule that opens each ruled list and product entry; the status pill border.
 
 ### Brand
 - **Logo Teal** (#4e9f96): exists only inside the logo artwork (`assets/img/logoIncu.png`). It is declared as `--brand` but no rule paints with it.
@@ -180,7 +176,7 @@ A near-monochrome palette of ink and cool grey on white, with a single deep teal
 - **Row title** (600, 1.0625rem, 1.45): H3s in ruled rows (services, how we work).
 - **Lede** (400, 1.1875rem, 1.6, max 56ch; 1.0625rem under 640px): the intro lede and the contact lede.
 - **Body** (400, 1.0625rem, 1.65): all running text, held to 60 to 64ch.
-- **Small** (0.9375rem, 1.5): nav, facts list, founder role, footer nav, small button.
+- **Small** (0.9375rem, 1.5): nav, facts list, footer nav, small button.
 - **Label** (600, 0.875rem, muted): the "Company facts" heading; sentence case, never uppercase, never tracked.
 - **Status** (600, 0.8125rem, line-height 1): product status pills.
 
@@ -212,7 +208,6 @@ Flat. Depth comes from the white/band alternation and from hairlines, never from
 - Hairlines (1px) are the primary form language: Rule Strong opens a list, Rule separates its rows.
 - Buttons have softly rounded corners (6px).
 - Status labels are full pills (999px).
-- The founder portrait is the only circle (88px).
 - Focus outlines are 2px Working Teal, offset 3px, with a 2px radius.
 - No cards, no bordered boxes, no image frames.
 
@@ -239,9 +234,6 @@ Each product is a register entry, not a card: Rule Strong top line, name (title)
 ### Status pill
 0.8125rem, 600, pill radius, 1px border. Default (Pre-launch): Muted text on white with a Rule Strong border. Live: Working Teal text on Teal Wash with a #a9cbc6 border.
 
-### Founder line
-88px circular portrait beside the name (Ink, 650) and a one-line role (Muted, 0.9375rem), opened by a Rule Strong line.
-
 ## Do's and Don'ts
 
 ### Do:
@@ -255,6 +247,7 @@ Each product is a register entry, not a card: Rule Strong top line, name (title)
 
 ### Don't:
 - **Don't** add a theme, metaphor or decorative world; the site is a company record.
+- **Don't** show the owner's name, photo or any personal detail; the site presents the company only.
 - **Don't** use cards, icon tiles, large product screenshots or case-study layouts.
 - **Don't** add shadows other than the scrolled header's `0 1px 8px rgb(20 25 23 / 0.06)`.
 - **Don't** paint UI with the logo teal (#4e9f96).

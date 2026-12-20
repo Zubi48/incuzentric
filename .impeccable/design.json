@@ -197,7 +197,7 @@
       },
       "small": {
         "displayName": "Small",
-        "purpose": "Nav, facts list, founder role, footer nav, small button."
+        "purpose": "Nav, facts list, footer nav, small button."
       },
       "label": {
         "displayName": "Label",
@@ -301,7 +301,7 @@
       "kind": "custom",
       "refersTo": "facts-row",
       "description": "Definition list ruled with hairlines; muted terms, ink values.",
-      "html": "<aside class=\"ds-facts\"><h2 class=\"ds-facts__title\">Company facts</h2><dl><div><dt>Legal name</dt><dd>Incuzentric LLC</dd></div><div><dt>Based in</dt><dd>United States</dd></div><div><dt>Founder</dt><dd>Carlos Zubiate</dd></div></dl></aside>",
+      "html": "<aside class=\"ds-facts\"><h2 class=\"ds-facts__title\">Company facts</h2><dl><div><dt>Legal name</dt><dd>Incuzentric LLC</dd></div><div><dt>Based in</dt><dd>United States</dd></div></dl></aside>",
       "css": ":host{--white:#ffffff;--band:#f5f7f6;--ink:#141917;--text:#2a312f;--muted:#5a6461;--rule:#dfe4e2;--rule-strong:#c4ccc9;--accent:#1e5d56;--accent-hover:#164943;--accent-tint:#e6f0ee;}.ds-facts{font-family:\"Public Sans\",ui-sans-serif,system-ui,-apple-system,\"Segoe UI\",sans-serif;max-width:420px;}.ds-facts h2,.ds-facts dl,.ds-facts dd{margin:0;}.ds-facts__title{font-size:.875rem;font-weight:600;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--rule-strong);}.ds-facts dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:16px;padding-block:12px;border-bottom:1px solid var(--rule);font-size:.9375rem;line-height:1.5;}.ds-facts dt{color:var(--muted);}.ds-facts dd{color:var(--ink);}"
     },
     {

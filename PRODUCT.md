@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primary: people deciding whether to hire or partner with Incuzentric, a U.S. LLC founded by Carlos Zubiate. They arrive from a link (the founder's profile, a product footer, a conversation) and want to know within seconds what the company builds, whether it ships real products, and how to reach it.
+Primary: people deciding whether to hire or partner with Incuzentric, a U.S. LLC. They arrive from a link (a product footer, a conversation, a search) and want to know within seconds what the company builds, whether it ships real products, and how to reach it.
 
 Secondary: visitors coming from Incuzentric's own products (Amorea, HardBlog) who want to see who is behind them.
 
@@ -35,13 +35,13 @@ Static site on GitHub Pages (repo Zubi48/incuzentric, CNAME incuzentric.com). Th
 
 ## Brand Commitments
 
+- **No personal information (owner, 2026-12-20):** the site must not show the owner's name, photo or any other personal detail. Present Incuzentric only as a company.
 - **Standing preference (owner, 2026-12-20):** the site is the LLC's company website: serious and professional, with no visual theme or metaphor, and it must not read as a portfolio. Amorea and HardBlog appear as the company's products, not as a showcase. Tone and finish bar: small software firms such as thoughtbot.com and 37signals.com (craft level only, not their look).
 - Name INCUZENTRIC; logo `assets/img/logoIncu.png` (hexagon mark, teal #4E9F96 on near-black), tagline "Technology Hub Incubator". Favicon `assets/img/favIconIn.png`.
 
 ## Evidence on Hand
 
 - Live products amorea.net and hardblog.net; screenshots captured from the live sites on 2026-12-19 in `assets/img/releases/`.
-- Founder: Carlos Zubiate, 9+ years in technology services; photo `assets/img/Profile.png`.
 - Absences: no client logos, testimonials, customer counts, awards, address or phone. The old template's placeholders were never real; do not reuse or invent them.
 
 ## Product Principles

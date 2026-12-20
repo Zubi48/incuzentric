@@ -151,10 +151,6 @@ a:hover { color: var(--accent-hover); }
 /* Company */
 .company > p { max-width: 64ch; }
 .company > p + p { margin-top: var(--s4); }
-.founder { margin-top: var(--s7); padding-top: var(--s5); border-top: 1px solid var(--rule-strong); display: flex; align-items: center; gap: var(--s5); }
-.founder img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; }
-.founder strong { display: block; color: var(--ink); font-weight: 650; font-size: 1.0625rem; }
-.founder span { display: block; color: var(--muted); font-size: 0.9375rem; }
 
 /* Contact */
 .contact__lede { font-size: 1.1875rem; max-width: 50ch; color: var(--ink); }
